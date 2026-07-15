@@ -1,0 +1,21 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1784078680144,206,HTTP Request - Navegar Productos,200,OK,jmeter-slave1-Comportamiento 1-2,text,true,,45184,124,3,3,https://dummyjson.com/products,198,0,136
+1784078680132,218,HTTP Request - Navegar Productos,200,OK,jmeter-slave2-Comportamiento 1-2,text,true,,45178,124,3,3,https://dummyjson.com/products,210,0,147
+1784078680375,58,HTTP Request - Consultar Producto,200,OK,jmeter-slave1-Comportamiento 1-2,text,true,,2600,126,3,3,https://dummyjson.com/products/1,58,0,0
+1784078680344,182,HTTP Request - Navegar Productos,200,OK,jmeter-slave1-Comportamiento 1-4,text,true,,45182,124,2,2,https://dummyjson.com/products,174,0,116
+1784078680244,398,HTTP Request - Iniciar Sesion,200,OK,jmeter-slave1-Comportamiento 1-3,text,true,,2905,236,2,2,https://dummyjson.com/auth/login,397,0,115
+1784078680544,202,HTTP Request - Navegar Productos,200,OK,jmeter-slave1-Comportamiento 1-6,text,true,,45184,124,2,2,https://dummyjson.com/products,182,0,122
+1784078680374,58,HTTP Request - Consultar Producto,200,OK,jmeter-slave2-Comportamiento 1-2,text,true,,2600,126,3,3,https://dummyjson.com/products/1,57,0,0
+1784078680746,63,HTTP Request - Consultar Producto,200,OK,jmeter-slave1-Comportamiento 1-6,text,true,,2602,126,2,2,https://dummyjson.com/products/1,62,0,0
+1784078680332,183,HTTP Request - Navegar Productos,200,OK,jmeter-slave2-Comportamiento 1-4,text,true,,45186,124,2,2,https://dummyjson.com/products,174,0,115
+1784078680747,251,HTTP Request - Navegar Productos,200,OK,jmeter-slave1-Comportamiento 1-8,text,true,,45184,124,3,3,https://dummyjson.com/products,227,0,149
+1784078680844,214,HTTP Request - Consultar Producto,200,OK,jmeter-slave1-Comportamiento 1-9,text,true,,2600,126,3,3,https://dummyjson.com/products/1,213,0,150
+1784078680232,401,HTTP Request - Iniciar Sesion,200,OK,jmeter-slave2-Comportamiento 1-3,text,true,,2911,236,2,2,https://dummyjson.com/auth/login,401,0,120
+1784078680944,235,HTTP Request - Navegar Productos,200,OK,jmeter-slave1-Comportamiento 1-10,text,true,,45180,124,2,2,https://dummyjson.com/products,212,0,145
+1784078680531,207,HTTP Request - Navegar Productos,200,OK,jmeter-slave2-Comportamiento 1-6,text,true,,45180,124,2,2,https://dummyjson.com/products,194,0,128
+1784078680999,275,HTTP Request - Iniciar Sesion,200,OK,jmeter-slave1-Comportamiento 1-8,text,true,,2911,236,1,1,https://dummyjson.com/auth/login,274,0,0
+1784078680740,69,HTTP Request - Consultar Producto,200,OK,jmeter-slave2-Comportamiento 1-6,text,true,,2602,126,2,2,https://dummyjson.com/products/1,68,0,0
+1784078680738,257,HTTP Request - Navegar Productos,200,OK,jmeter-slave2-Comportamiento 1-8,text,true,,45202,124,3,3,https://dummyjson.com/products,236,0,161
+1784078680833,223,HTTP Request - Consultar Producto,200,OK,jmeter-slave2-Comportamiento 1-9,text,true,,2602,126,3,3,https://dummyjson.com/products/1,223,0,160
+1784078680937,224,HTTP Request - Navegar Productos,200,OK,jmeter-slave2-Comportamiento 1-10,text,true,,45182,124,2,2,https://dummyjson.com/products,213,0,147
+1784078680996,276,HTTP Request - Iniciar Sesion,200,OK,jmeter-slave2-Comportamiento 1-8,text,true,,2909,236,1,1,https://dummyjson.com/auth/login,276,0,0
